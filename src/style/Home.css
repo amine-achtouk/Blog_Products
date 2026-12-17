@@ -1,0 +1,102 @@
+.nb-home {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 64px 24px 80px;
+}
+
+.nb-home-hero {
+  background-color: var(--nb-surface, #ffffff);
+  border: var(--nb-border, 3px solid #0a0a0a);
+  box-shadow: 8px 8px 0px var(--nb-ink, #0a0a0a);
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.nb-home-eyebrow {
+  background-color: var(--nb-ink, #0a0a0a);
+  color: #ffffff;
+  font-family: "Space Mono", monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 6px 12px;
+}
+
+.nb-home-title {
+  margin: 0;
+  font-size: clamp(2.6rem, 6vw, 4.75rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--nb-ink, #0a0a0a);
+}
+
+.nb-home-highlight {
+  display: inline-block;
+  background-color: var(--nb-yellow, #ffd000);
+  border: 3px solid var(--nb-ink, #0a0a0a);
+  padding: 0 14px 4px;
+  box-shadow: 4px 4px 0px var(--nb-ink, #0a0a0a);
+}
+
+.nb-home-subtitle {
+  margin: 0;
+  max-width: 580px;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: #1f1f1f;
+  font-weight: 500;
+}
+
+.nb-home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.nb-home-btn {
+  text-decoration: none;
+  color: var(--nb-ink, #0a0a0a);
+  font-family: "Space Mono", monospace;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  border: 3px solid var(--nb-ink, #0a0a0a);
+  box-shadow: 4px 4px 0px var(--nb-ink, #0a0a0a);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.nb-home-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--nb-ink, #0a0a0a);
+}
+
+.nb-home-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--nb-ink, #0a0a0a);
+}
+
+.nb-home-btn-primary {
+  background-color: var(--nb-cyan, #00e5ff);
+}
+
+.nb-home-btn-secondary {
+  background-color: var(--nb-pink, #ff4fd8);
+}
+
+@media (max-width: 640px) {
+  .nb-home {
+    padding: 32px 16px 48px;
+  }
+
+  .nb-home-hero {
+    padding: 28px 20px;
+    box-shadow: 5px 5px 0px var(--nb-ink, #0a0a0a);
+  }
+}

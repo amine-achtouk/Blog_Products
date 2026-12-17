@@ -1,0 +1,35 @@
+.nb-footer {
+  background-color: var(--nb-bg, #faf6e8);
+  border-top: var(--nb-border, 3px solid #0a0a0a);
+  margin-top: auto;
+}
+
+.nb-footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nb-footer-text {
+  margin: 0;
+  font-family: "Space Mono", monospace;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--nb-ink, #0a0a0a);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nb-footer-badge {
+  background-color: var(--nb-yellow, #ffd000);
+  border: 2px solid var(--nb-ink, #0a0a0a);
+  padding: 2px 8px;
+  box-shadow: 2px 2px 0px var(--nb-ink, #0a0a0a);
+}

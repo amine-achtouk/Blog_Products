@@ -1,0 +1,94 @@
+/* Optional: drop this in index.html for authentic brutalist display + mono feel */
+/* @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap'); */
+
+:root {
+  --nb-bg: #faf6e8;
+  --nb-surface: #ffffff;
+  --nb-ink: #0a0a0a;
+  --nb-yellow: #ffd000;
+  --nb-pink: #ff4fd8;
+  --nb-cyan: #00e5ff;
+  --nb-border: 3px solid #0a0a0a;
+  --nb-shadow: 4px 4px 0px #0a0a0a;
+  --nb-shadow-hover: 6px 6px 0px #0a0a0a;
+}
+
+body {
+  margin: 0;
+  background-color: var(--nb-bg);
+  color: var(--nb-ink);
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+}
+
+.nb-header {
+  background-color: var(--nb-bg);
+  border-bottom: var(--nb-border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.nb-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nb-brand {
+  text-decoration: none;
+  color: var(--nb-ink);
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 2px solid var(--nb-ink);
+  background-color: var(--nb-yellow);
+  box-shadow: 3px 3px 0px var(--nb-ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.nb-brand:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--nb-ink);
+}
+
+.nb-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nb-nav-link {
+  text-decoration: none;
+  color: var(--nb-ink);
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border: 2px solid var(--nb-ink);
+  background-color: var(--nb-surface);
+  box-shadow: 3px 3px 0px var(--nb-ink);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+}
+
+.nb-nav-link:hover {
+  background-color: var(--nb-cyan);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px var(--nb-ink);
+}
+
+.nb-nav-link.is-active {
+  background-color: var(--nb-pink);
+  color: var(--nb-ink);
+}
+
+.nb-nav-link:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px var(--nb-ink);
+}
