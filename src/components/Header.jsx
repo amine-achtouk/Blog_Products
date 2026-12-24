@@ -1,8 +1,18 @@
 import { Link, useLocation } from "react-router-dom"
+import { useDispatch } from "react-redux";
+import { useNavigate } from "react-router-dom";
+import { logoutUser } from "../redux/action";
 import '../style/Header.css'
 
 const Header = () => {
   const { pathname } = useLocation()
+  const dispatch = useDispatch();
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    dispatch(logoutUser());
+    navigate("/login");
+  }
 
   return (
     <header className="nb-header">
@@ -24,6 +34,9 @@ const Header = () => {
           >
             Blogs
           </Link>
+          <button onClick={handleLogout} className="logout-btn">
+              LOGOUT
+          </button>
         </nav>
       </div>
     </header>
